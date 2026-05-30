@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Vet Align — Purple/Teal/Lavender palette */
+    --background: 300 30% 96%;
+    --foreground: 280 40% 15%;
+
+    --card: 300 25% 98%;
+    --card-foreground: 280 40% 15%;
+
+    --primary: 280 93% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 161 61% 48%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 300 20% 92%;
+    --muted-foreground: 280 20% 45%;
+
+    --accent: 161 55% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 35 90% 55%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 300 20% 88%;
+    --input: 300 20% 88%;
+    --ring: 280 93% 28%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 280 20% 10%;
+    --foreground: 300 20% 95%;
+    --card: 280 20% 13%;
+    --card-foreground: 300 20% 95%;
+    --primary: 280 80% 65%;
+    --primary-foreground: 280 20% 10%;
+    --secondary: 161 55% 38%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 280 15% 20%;
+    --muted-foreground: 280 15% 65%;
+    --accent: 161 50% 45%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --warning: 35 85% 60%;
+    --warning-foreground: 0 0% 100%;
+    --border: 280 15% 22%;
+    --input: 280 15% 22%;
+    --ring: 280 80% 65%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Nunito', sans-serif;
+    margin: 0;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+
+  #root {
+    min-height: 100svh;
+  }
+}
